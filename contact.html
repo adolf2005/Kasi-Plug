@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Cheki Plug</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">CHEKI PLUG</div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <div class="cart-icon" id="cartBtn">
+            🛒 <span id="cartCount">0</span>
+        </div>
+    </header>
+
+    <main class="contact-page">
+        <h1>Get in Touch</h1>
+        <div class="contact-info">
+            <p><strong>WhatsApp:</strong> <a href="https://wa.me/277429103">+27 74 291 03</a></p>
+            <p><strong>Email:</strong> <a href="mailto:legaswaadolf4@gmail.com">legaswaadolf4@gmail.com</a></p>
+            <p><strong>Instagram:</strong> <a href="https://instagram.com/_adolf.xyz" target="_blank">@_adolf.xyz</a></p>
+        </div>
+        <p class="note">For custom orders, bulk inquiries, or sizing help, DM us on WhatsApp.</p>
+    </main>
+
+    <div class="cart-drawer" id="cartDrawer">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button id="closeCart">&times;</button>
+        </div>
+        <div id="cartItems" class="cart-items"></div>
+        <div class="cart-footer">
+            <p>Total: <strong id="cartTotal">R0</strong></p>
+            <button id="checkoutBtn" class="btn whatsapp-btn">Order on WhatsApp</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
