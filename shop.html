@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop | Cheki Plug</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">CHEKI PLUG</div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <div class="cart-icon" id="cartBtn">
+            🛒 <span id="cartCount">0</span>
+        </div>
+    </header>
+
+    <main class="shop-page">
+        <h1>All Products</h1>
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="tshirt">T-Shirts</button>
+            <button class="filter-btn" data-filter="hoodie">Hoodies</button>
+            <button class="filter-btn" data-filter="jeans">Jeans/Pants</button>
+            <button class="filter-btn" data-filter="shoes">Shoes</button>
+            <button class="filter-btn" data-filter="jacket">Jackets</button>
+        </div>
+        <div class="product-grid" id="shopGrid"></div>
+    </main>
+
+    <div class="cart-drawer" id="cartDrawer">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button id="closeCart">&times;</button>
+        </div>
+        <div id="cartItems" class="cart-items"></div>
+        <div class="cart-footer">
+            <p>Total: <strong id="cartTotal">R0</strong></p>
+            <button id="checkoutBtn" class="btn whatsapp-btn">Order on WhatsApp</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
