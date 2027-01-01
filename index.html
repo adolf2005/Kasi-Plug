@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cheki Plug | Custom Streetwear</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">CHEKI PLUG</div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <div class="cart-icon" id="cartBtn">
+            🛒 <span id="cartCount">0</span>
+        </div>
+    </header>
+
+    <!-- Video Hero -->
+    <section class="hero">
+        <video autoplay muted loop playsinline class="hero-video">
+            <source src="https://videos.pexels.com/video-files/4463323/4463323-hd_1920_1080_25fps.mp4" type="video/mp4">
+        </video>
+        <div class="hero-overlay">
+            <h1>Wear Your <span>Identity.</span></h1>
+            <p>Custom tees, hoodies, jeans & kicks for the bold.</p>
+            <a href="shop.html" class="btn">Shop Now</a>
+        </div>
+    </section>
+
+    <!-- Scroll Driven Section -->
+    <section class="scroll-section">
+        <div class="reveal">
+            <h2>Built for the Streets.</h2>
+            <p>Premium fabrics. Custom prints. Sizes for everyone.</p>
+        </div>
+    </section>
+
+    <section class="featured">
+        <h2>Quick Picks</h2>
+        <div class="product-grid" id="featuredGrid"></div>
+    </section>
+
+    <!-- Cart Drawer -->
+    <div class="cart-drawer" id="cartDrawer">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button id="closeCart">&times;</button>
+        </div>
+        <div id="cartItems" class="cart-items"></div>
+        <div class="cart-footer">
+            <p>Total: <strong id="cartTotal">R0</strong></p>
+            <button id="checkoutBtn" class="btn whatsapp-btn">Order on WhatsApp</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
